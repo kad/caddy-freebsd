@@ -36,11 +36,12 @@ XCADDY_VERSION!=${MAKE} -C ${PORTSDIR:U/usr/ports}/www/xcaddy -V '$${DISTVERSION
 # Pinned plugin versions. Override the whole list in make.conf with
 # CADDY_CUSTOM_PLUGINS= ... to build something else.
 CADDY_CUSTOM_PLUGINS?=	\
-	github.com/mholt/caddy-l4@v0.1.2 \
+	github.com/mholt/caddy-l4@v0.1.3 \
 	github.com/mholt/caddy-dynamicdns@v0.0.0-20260805195708-67d107a42c02 \
 	github.com/mholt/caddy-ratelimit@v0.1.0 \
 	github.com/caddy-dns/cloudflare@v0.2.4 \
-	github.com/kad/wstunnel-go/pkg/caddy@v0.0.8
+	github.com/kad/caddy-dns-joker@v0.0.0-20261223181443-7c641cd728fc \
+	github.com/kad/wstunnel-go/pkg/caddy@v0.0.10
 
 # Modules pinned to a version without being plugins (module@version), e.g. the
 # core module of a plugin that lives in the same repository.
