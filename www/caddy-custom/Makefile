@@ -41,11 +41,13 @@ CADDY_CUSTOM_PLUGINS?=	\
 	github.com/mholt/caddy-ratelimit@v0.1.0 \
 	github.com/caddy-dns/cloudflare@v0.2.4 \
 	github.com/kad/caddy-dns-joker@v0.0.0-20261223181443-7c641cd728fc \
-	github.com/kad/wstunnel-go/pkg/caddy@v0.0.10
+	github.com/kad/wstunnel-go/pkg/caddy@v0.0.12 \
+	github.com/kad/wstunnel-go/pkg/auth/radius \
+	github.com/kad/wstunnel-go/pkg/auth/ldap
 
 # Modules pinned to a version without being plugins (module@version), e.g. the
 # core module of a plugin that lives in the same repository.
-CADDY_CUSTOM_DEPS?=	
+CADDY_CUSTOM_DEPS?=	github.com/kad/wstunnel-go@v0.0.12
 
 .for plugin in ${CADDY_CUSTOM_PLUGINS}
 PLUGINS+=	--with ${plugin}
